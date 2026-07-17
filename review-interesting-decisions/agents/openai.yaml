@@ -1,4 +1,4 @@
 interface:
   display_name: "Interesting Decisions Review"
-  short_description: "Audit meaningful decisions in any game"
-  default_prompt: "Use $review-interesting-decisions to audit the current game decision space."
+  short_description: "Audit decisions and emotional experience"
+  default_prompt: "Use $review-interesting-decisions to audit the game's decisions and the experiences they generate."

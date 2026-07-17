@@ -1,13 +1,13 @@
 ---
 name: review-interesting-decisions
-description: Review any game, gameplay loop, system, feature, or iteration through the interesting-decisions lens. Use for evaluating meaningful choice, false choices, decision droughts, dominant strategies, decision-time information, player learning, repetition, or before-and-after changes to a game's decision space.
+description: Review any game, gameplay loop, system, feature, or iteration through interesting-decisions and experience-engine lenses. Use for meaningful choice, false choices, decision droughts, dominant strategies, player learning, emotional payoff, fiction-mechanic alignment, pacing, or before-and-after comparisons.
 ---
 
 # Review Interesting Decisions
 
 ## Core principle
 
-Treat player-visible play as a sequence of state-dependent tradeoffs with understandable consequences. A player action is not automatically a decision.
+A player action is not automatically a decision. First review player-visible play as a sequence of state-dependent tradeoffs with understandable consequences. Then judge the emotionally relevant experiences those decisions help the game generate. Decision quality is a means, not the final design outcome.
 
 ## Required references
 
@@ -20,15 +20,15 @@ Read both before reviewing:
 
 1. Select whole-game, focused-loop, or iteration-comparison scope. State the target, decision horizons, and exclusions. Use whole-game scope for broad requests.
 2. Gather player-visible evidence. Exercise the running game when useful and available. Inspect implementation or content data when available to verify reachability and causes. Treat design prose as intent only.
-3. Map candidate decisions chronologically before judging them. Capture state, goal, options, information, tradeoff, consequences, feedback, and cadence.
+3. Map candidate decisions chronologically before judging them. Capture state, goal, options, information, tradeoff, consequences, feedback, recurrence, the human-relevant event, intended emotion, and fiction-mechanic bridge.
 4. Apply every structural gate and quality test in the rubric. Classify each beat from evidence rather than intuition.
-5. Review cadence, droughts, overload, dominant strategies, cross-horizon effects, premise expression, and truthful learning across the system.
-6. Express each improvement as a decision delta: credible alternatives, tradeoff, decision-time information, material consequence, and truthful feedback.
+5. Review decision cadence, emotional pacing, generativity, elegance, accessibility and depth, reward alignment, multiplayer mind games, premise expression, and truthful and felt feedback across the system.
+6. Express decision improvements as decision deltas. Express non-decision experience improvements separately through their trigger, intended emotion, delivery, evidence, and attention and development costs. Never present the latter as added agency.
 7. Emit the report contract in order. Compare against a prior review only when a real baseline supports the comparison.
 
 ## Boundaries
 
-- Label material claims `Observed`, `Implemented-not observed`, or `Intended only`. Give intended-only mechanics no credit in the current-game verdict.
+- Label mechanic claims `Observed`, `Implemented-not observed`, or `Intended only`. Separately label emotional-response evidence `Observed response`, `Inferred trigger`, or `Intended effect`.
 - Use `pass`, `partial`, or `fail` evidence for each test. Never collapse the review into one aggregate score.
 - Do not count clicks, rewards, difficulty, content volume, or randomness as interesting by themselves.
 - Count expressive, narrative, spatial, social, or informational alternatives only when the game acknowledges them with a relevant tradeoff or material consequence.
